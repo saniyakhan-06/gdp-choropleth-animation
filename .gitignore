@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Generated outputs
+*.mp4
+*.gif
+choropleth_frames_map/
+choropleth_map/
+
+# Optional Jupyter
+.ipynb_checkpoints/
